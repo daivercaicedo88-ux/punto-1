@@ -1,0 +1,14 @@
+# punto-1
+4 trabajo
+# include
+	
+	int main()[
+	int arr[]=[20,30,15,123,47];
+	int *aparr=arr;
+	
+		prinft("primer elemento: %p/n",aparr
+		   prinft("primer elemento: %d/n"*aparr);
+	      prinft("segundo elemento: %d/n",*(aparr+1));
+	return 0;
+}
+
